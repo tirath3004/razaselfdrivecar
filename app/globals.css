@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: 12 74 110;
+  --brand-secondary: 255 165 60;
+  --brand-ink: 11 18 32;
+  --brand-sand: 248 246 241;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: rgb(var(--brand-ink));
+  background: rgb(var(--brand-sand));
+}
+
+.container {
+  @apply mx-auto w-full max-w-6xl px-4;
+}
