@@ -1,5 +1,6 @@
 import './globals.css';
 
+import Script from 'next/script';
 import Footer from '../components/Footer';
 import Header from '../components/Header';
 import FloatingWhatsAppButton from '../components/FloatingWhatsAppButton';
@@ -95,6 +96,18 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
+        <Script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-5F95WGSM"
+          strategy="afterInteractive"
+        />
+        <Script id="google-tag-manager-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          `}
+        </Script>
         <Header />
         <main>{children}</main>
         <Footer />
