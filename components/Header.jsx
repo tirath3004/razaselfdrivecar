@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 
 import MobileNav from './MobileNav';
@@ -8,8 +9,16 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-black/5 bg-white/85 backdrop-blur">
       <div className="container flex items-center justify-between py-3">
-        <Link href="/" className="flex items-center gap-3">
-          <div className="leading-tight">
+        <Link href="/" className="flex items-center gap-3" aria-label={`${SITE_NAME} home`}>
+          <Image
+            src="/img/logo.png"
+            alt={SITE_NAME}
+            width={1254}
+            height={1254}
+            priority
+            className="h-12 w-12 object-contain"
+          />
+          <div className="hidden leading-tight sm:block">
             <div className="text-sm font-semibold text-brand-ink">{SITE_NAME}</div>
             <div className="text-xs text-black/60">{BUSINESS.location}</div>
           </div>

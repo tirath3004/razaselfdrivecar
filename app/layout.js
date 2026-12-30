@@ -21,6 +21,14 @@ export async function generateMetadata() {
     metadataBase: new URL(SITE_URL),
     title,
     description,
+    icons: {
+      icon: [
+        { url: '/img/logo.png', type: 'image/png' },
+      ],
+      apple: [
+        { url: '/img/logo.png', type: 'image/png' },
+      ],
+    },
     keywords: [
       'Self drive car rental Goa',
       'Car on rent in Goa',
@@ -81,6 +89,7 @@ export default function RootLayout({ children }) {
       },
     ],
     image: new URL('/img/misc/goa-hero.jpg', SITE_URL).toString(),
+    logo: new URL('/img/logo.png', SITE_URL).toString(),
   };
 
   return (

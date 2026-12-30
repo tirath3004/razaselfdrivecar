@@ -225,6 +225,36 @@ export const vehicles = [
     },
   },
   {
+    id: 'i20-automatic',
+    type: 'car',
+    category: 'Automatic',
+    name: 'Hyundai i20 (Automatic)',
+    priceLabel: 'Starts from ₹1800/day',
+    specs: {
+      seats: '5 Seats',
+      transmission: 'Automatic',
+    },
+    image: {
+      src: '/img/cars/Hyundai i 20 Automatic.png',
+      alt: 'Hyundai i20 (Automatic) for rent in Goa',
+    },
+  },
+  {
+    id: 'fronx-automatic',
+    type: 'car',
+    category: 'Automatic',
+    name: 'Maruti Suzuki Fronx (Automatic)',
+    priceLabel: 'Starts from ₹1800/day',
+    specs: {
+      seats: '5 Seats',
+      transmission: 'Automatic',
+    },
+    image: {
+      src: '/img/cars/Fronx Automatic.png',
+      alt: 'Maruti Suzuki Fronx (Automatic) for rent in Goa',
+    },
+  },
+  {
     id: 'creta-panoramic-open-sunroof',
     type: 'car',
     category: 'Manual',
