@@ -93,6 +93,17 @@ export default function RootLayout({ children }) {
     logo: new URL('/img/logo.png', SITE_URL).toString(),
   };
 
+  const websiteJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE_URL}/#website`,
+    name: SITE_NAME,
+    url: SITE_URL,
+    publisher: {
+      '@id': `${SITE_URL}/#business`,
+    },
+  };
+
   return (
     <html lang="en">
       <body>
@@ -114,6 +125,7 @@ export default function RootLayout({ children }) {
         <FloatingWhatsAppButton />
         <StickyCallButton />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd).replace(/</g, '\\u003c') }} />
       </body>
     </html>
   );
