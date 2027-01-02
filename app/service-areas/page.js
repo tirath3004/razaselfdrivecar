@@ -10,7 +10,7 @@ export function generateMetadata() {
   return buildMetadata({
     title: `Car and Bike Rental Service Areas | Goa`,
     description:
-      'See the confirmed Raza Selfdrive service areas in North Goa, South Goa, Panaji, Margao, Vasco, Calangute, Baga, Candolim, and Anjuna.',
+      'See Raza Selfdrive car and bike rental service areas across North and South Goa, including all major towns, beaches, talukas, and transport hubs.',
     keywords: ['self drive car in North Goa', 'self drive car in South Goa', 'car rental areas Goa'],
     canonicalPath: '/service-areas',
   });
@@ -35,7 +35,7 @@ export default function ServiceAreasPage() {
         title="Service Areas"
         as="h1"
         breadcrumbPath="/service-areas"
-        subtitle="Raza Selfdrive lists service across North Goa and South Goa, including Panaji, Margao, Vasco, Calangute, Baga, Candolim, and Anjuna. Select a region or town to see vehicle options and local booking information; contact us to coordinate the exact pickup point for your dates."
+        subtitle="Raza Selfdrive provides car and bike rental service across all of North Goa and South Goa. Select a town, beach, taluka, or nearby area to see booking information and coordinate pickup for your dates."
       >
         <div className="grid gap-10 md:grid-cols-2">
           <div>
@@ -71,7 +71,7 @@ export default function ServiceAreasPage() {
               items={[
                 {
                   q: 'Which places are confirmed service areas?',
-                  a: 'The confirmed list includes North Goa, South Goa, Panaji, Calangute, Baga, Candolim, Anjuna, Margao, and Vasco.',
+                  a: 'We cover the complete North Goa and South Goa regions, including all listed towns, beaches, villages, transport hubs, and nearby areas.',
                 },
                 {
                   q: 'How do I confirm a pickup point?',

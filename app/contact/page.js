@@ -21,7 +21,7 @@ export default function ContactPage() {
         title="Contact & Booking"
         as="h1"
         breadcrumbPath="/contact"
-        subtitle="Call or WhatsApp Raza Selfdrive to ask about a car or bike, share your dates, and confirm availability and pickup details. Service is listed for North Goa, South Goa, Panaji, Calangute, Baga, Candolim, Anjuna, Margao, and Vasco; contact us to coordinate the exact handover."
+        subtitle="Call or WhatsApp Raza Selfdrive to ask about a car or bike, share your dates, and confirm availability and pickup details. We cover all of North Goa and South Goa; contact us to coordinate the exact handover."
       >
         <div className="grid gap-8 md:grid-cols-2">
           {BUSINESS.whatsapp ? (
@@ -60,6 +60,9 @@ export default function ContactPage() {
 
             <h3 className="mt-8 text-base font-semibold text-brand-ink">Service areas</h3>
             <div className="mt-2">{BUSINESS.serviceAreas.join(', ')}</div>
+
+            <h3 className="mt-8 text-base font-semibold text-brand-ink">Address</h3>
+            <div className="mt-2">{BUSINESS.location}</div>
 
             <h3 className="mt-8 text-base font-semibold text-brand-ink">Hours</h3>
             <div className="mt-2">Daily: {BUSINESS.openingHours.opens} - {BUSINESS.openingHours.closes}</div>

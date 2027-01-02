@@ -24,7 +24,7 @@ export function generateMetadata({ params }) {
     description:
       place
         ? `See car and bike rental information for ${place}, Goa. Review listed starting rates and contact Raza Selfdrive to coordinate pickup for your dates.`
-        : 'See confirmed Raza Selfdrive service areas in North Goa, South Goa, Panaji, Margao, Vasco, Calangute, Baga, Candolim, and Anjuna.',
+        : 'See Raza Selfdrive car and bike rental service areas across all of North Goa and South Goa.',
     keywords: place
       ? [
           'Car rental in Goa',

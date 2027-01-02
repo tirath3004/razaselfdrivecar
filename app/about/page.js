@@ -30,7 +30,7 @@ export default function AboutPage() {
           <h2 className="text-lg font-semibold text-brand-ink">Business details</h2>
           <p className="mt-2">
             The business contact number is <a className="font-semibold text-brand-primary hover:underline" href={`tel:${BUSINESS.phone}`}>{BUSINESS.phone}</a>.
-            Rental hours are daily from 08:00 to 22:00. The public address provided for the website is Margao, Goa, India.
+            Rental hours are daily from 08:00 to 22:00. The public address provided for the website is {BUSINESS.location}.
             No customer ratings or reviews are published here.
           </p>
           <h2 className="mt-6 text-lg font-semibold text-brand-ink">Vehicle choices</h2>

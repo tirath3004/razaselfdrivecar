@@ -177,7 +177,7 @@ export default function HomePage() {
             },
             {
               q: 'Which areas do you serve?',
-              a: 'Confirmed service areas are North Goa, South Goa, Panaji, Calangute, Baga, Candolim, Anjuna, Margao, and Vasco. Contact us to coordinate the pickup point for your dates.',
+              a: 'We cover all of North Goa and South Goa, including all listed towns, beaches, villages, talukas, and nearby transport areas. Contact us to coordinate the pickup point for your dates.',
             },
             {
               q: 'Are monthly rentals available?',
